@@ -12,3 +12,11 @@ readings are close, the platform holds its position.
 
 ## Arduino Code
 [Download my Arduino sketch](./Light-Tracker-code.ino)
+
+## Check-in 2 – Building the Platform
+
+I built a cardboard platform for the light tracker. At first, I tried putting the Arduino and breadboard on the platform, but the servo struggled to turn the extra weight. I moved the Arduino and breadboard back to the base and used jumper wires to connect the two photoresistors to the moving platform. Now the servo only has to turn the cardboard, sensors, and their wires.
+
+I added a cardboard divider between the photoresistors so light coming from one side casts a shadow on the other sensor. I also used the Serial Monitor to check each sensor reading after extending the wires.
+
+[Watch my Check-in 2 progress video](./check-in-2.mp4)
