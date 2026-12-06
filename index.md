@@ -20,3 +20,15 @@ I built a cardboard platform for the light tracker. At first, I tried putting th
 I added a cardboard divider between the photoresistors so light coming from one side casts a shadow on the other sensor. I also used the Serial Monitor to check each sensor reading after extending the wires.
 
 [Watch my Check-in 2 progress video](./check-in-2.mp4)
+
+## Final Project – Light-Tracking Platform
+
+For my final build, I mounted the cardboard platform on the servo and kept the Arduino and breadboard on the base. The video shows how the platform responds as I move the flashlight from side to side.
+
+[Watch my final demo](./final-demo.mp4)
+
+### Circuit Diagram
+
+![My hand-drawn light tracker circuit diagram](./circuit-diagram.jpeg)
+
+The Arduino reads the left photoresistor on A0 and the right one on A1. Each photoresistor is paired with a 2 kΩ resistor. Pin D9 sends the signal that turns the servo.
