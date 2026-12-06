@@ -6,6 +6,8 @@ measure the light on each side of a cardboard divider. The Arduino compares
 the readings and moves the servo toward the brighter side. When the
 readings are close, the platform holds its position.
 
+![My Arduino light tracker with two photoresistors on a servo-mounted cardboard platform](./light-tracker.jpeg)
+
 ## Demo
 [Watch the light tracker follow a flashlight](./demo.mp4)
 
