@@ -33,11 +33,11 @@ My original goal was to build a platform that follows a flashlight left and righ
 
 ### What Went Well and What I Learned
 
-The tracker followed the flashlight in both directions, and the cardboard divider helped the sensors detect which side was brighter. The hardest part was getting the servo to turn the platform with the Arduino and breadboard on it. I moved both to the base and used jumper wires to connect the sensors. I learned how much the weight of the moving parts matters, even on a small build. I also learned to check each sensor in the Serial Monitor, which helped me figure out whether the problem was the sensor reading or the servo movement.
+The tracker followed the flashlight in both directions, and the cardboard divider helped the sensors detect which side was brighter. The hardest part was getting the servo to turn the platform with the Arduino and breadboard on it. I moved both to the plate and used jumper wires to connect the sensors. I also learned to check each sensor in the Serial Monitor, which helped me figure out whether the problem was the sensor reading or the servo movement when I had issues.
 
 ### Improvements and Real-World Use
 
-With more time, I’d turn this into a tracker for a small solar panel so it could follow the sun throughout the day. Commercial solar trackers use the same basic idea to keep a panel facing the sun. I’d add a second pair of light sensors and a second servo so the panel could tilt up and down as well as turn left and right. For outdoor use, I’d replace the cardboard with a weather-resistant frame, protect the electronics, and choose motors strong enough to move the panel.
+With more time, I’d turn this into a tracker for a small solar panel so it could follow the sun throughout the day. Commercial solar trackers use the same basic idea to keep a panel facing the sun. I’d add a second pair of light sensors and a second servo so the panel could tilt up and down as well as turn left and right. For outdoor use, I’d replace the cardboard with a real frame to protect the electronics.
 
 ### Circuit Diagram
 
